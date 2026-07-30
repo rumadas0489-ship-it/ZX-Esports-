@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZX Esports Admin Panel</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+padding:20px;
+}
+
+.header{
+text-align:center;
+font-size:28px;
+font-weight:bold;
+color:#00ffff;
+margin-bottom:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 0 10px rgba(0,255,255,.2);
+}
+
+.card h2{
+color:#00ffff;
+margin-bottom:15px;
+}
+
+input,select{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:none;
+border-radius:8px;
+background:#334155;
+color:#fff;
+font-size:16px;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:10px;
+border:none;
+border-radius:8px;
+background:#00ffff;
+color:#000;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#00cccc;
+}
+
+.player{
+background:#334155;
+padding:12px;
+margin-top:10px;
+border-radius:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+ZX Esports Admin
+</div>
+
+<div class="card">
+
+<h2>Create Tournament</h2>
+
+<input type="text" placeholder="Tournament Name">
+
+<input type="text" placeholder="Tournament ID">
+
+<input type="number" placeholder="Entry Fee">
+
+<input type="number" placeholder="Prize Pool">
+
+<input type="date">
+
+<input type="time">
+
+<input type="text" placeholder="Room ID">
+
+<input type="text" placeholder="Room Password">
+
+<button onclick="alert('Tournament Created Successfully!')">
+Create Tournament
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Registered Players</h2>
+
+<div class="player">
+Player : ZX Player<br>
+UID : 123456789<br>
+Phone : 9876543210
+</div>
+
+<div class="player">
+Player : Raja<br>
+UID : 987654321<br>
+Phone : 9123456789
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Payment Verification</h2>
+
+<input type="text" placeholder="Transaction ID">
+
+<select>
+<option>Approve</option>
+<option>Reject</option>
+</select>
+
+<button>
+Update Payment Status
+</button>
+
+</div>
+
+</body>
+</html>

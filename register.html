@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZX Esports - Register</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+width:90%;
+max-width:400px;
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,255,255,.2);
+}
+
+.logo{
+text-align:center;
+font-size:30px;
+font-weight:bold;
+color:#00ffff;
+margin-bottom:10px;
+}
+
+h2{
+text-align:center;
+color:white;
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+background:#334155;
+color:white;
+font-size:16px;
+}
+
+input::placeholder{
+color:#cbd5e1;
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:8px;
+background:#00ffff;
+color:black;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#00cccc;
+}
+
+p{
+text-align:center;
+margin-top:15px;
+color:white;
+}
+
+a{
+color:#00ffff;
+text-decoration:none;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="logo">
+ZX Esports
+</div>
+
+<h2>Player Registration</h2>
+
+<form>
+
+<input
+type="text"
+placeholder="Player Name"
+required>
+
+<input
+type="number"
+placeholder="Free Fire UID"
+required>
+
+<input
+type="tel"
+placeholder="Phone Number"
+required>
+
+<input
+type="password"
+placeholder="Password"
+required>
+
+<button type="submit">
+Register
+</button>
+
+</form>
+
+<p>
+Already have an account?
+<a href="login.html">
+Login
+</a>
+</p>
+
+</div>
+
+</body>
+</html>

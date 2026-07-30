@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZX Esports - Login</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+width:90%;
+max-width:400px;
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,255,255,.2);
+}
+
+.logo{
+text-align:center;
+font-size:30px;
+font-weight:bold;
+color:#00ffff;
+margin-bottom:10px;
+}
+
+h2{
+text-align:center;
+color:#fff;
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+background:#334155;
+color:#fff;
+font-size:16px;
+}
+
+input::placeholder{
+color:#cbd5e1;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:10px;
+border:none;
+border-radius:8px;
+background:#00ffff;
+color:#000;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#00cccc;
+}
+
+.options{
+display:flex;
+justify-content:space-between;
+margin-top:15px;
+font-size:14px;
+}
+
+.options a{
+color:#00ffff;
+text-decoration:none;
+}
+
+.register{
+text-align:center;
+margin-top:20px;
+color:#fff;
+}
+
+.register a{
+color:#00ffff;
+text-decoration:none;
+font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="logo">ZX Esports</div>
+
+<h2>Player Login</h2>
+
+<form action="index.html">
+
+<input
+type="tel"
+placeholder="Phone Number"
+required>
+
+<input
+type="password"
+placeholder="Password"
+required>
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+<div class="options">
+<a href="#">Forgot Password?</a>
+<a href="register.html">Register</a>
+</div>
+
+<div class="register">
+Welcome to <b>ZX Esports</b>
+</div>
+
+</div>
+
+</body>
+</html>
